@@ -21,8 +21,7 @@ Relatorio
 │   ├── w1-g1.3/, w1-g1.5/, w1-g1.6/     # entregas do grupo nos workshops 1
 │   ├── w2-g2.2/ … w2-g2.6/, w2-cqrs/    # entregas e tarefas do workshops 2
 ├── referencia/                          # arquivo de referência do professor
-├── autoavaliacao.csv                    # planilha de autoavaliação (mesma tabela do README)
-└── roteiro-video.md                     # roteiro do vídeo de apresentação (≤ 15 min)
+└── autoavaliacao.csv                    # planilha de autoavaliação (mesma tabela do README)
 ```
 
 Cada linha da tabela abaixo aponta para o registro dentro do arquivo de respostas da aula correspondente (âncoras `#` nos títulos das seções). As atividades realizadas **individualmente** são todas as de aula; as colaborativas (com orientação explícita de grupo) são as entregas/apresentações dos workshops.
