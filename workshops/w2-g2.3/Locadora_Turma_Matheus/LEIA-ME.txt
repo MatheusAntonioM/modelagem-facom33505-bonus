@@ -1,0 +1,13 @@
+WORKSHOP | LOCADORA DE FILMES
+
+Extraia o ZIP. No IntelliJ, abra a pasta que contém pom.xml. Selecione um JDK 17 ou 21 e aguarde a importação do Maven. No primeiro uso é preciso internet para baixar as dependências. Faça essa preparação antes da aula.
+
+1. Execute LocadoraApplication. Quando aparecer “Started”, abra http://localhost:8080. O botão envia um pedido de cada vez. Clique novamente depois de aparecer a primeira resposta.
+2. Abra RegistrarLocacaoTest em src/test/java. Execute o teste pelo triângulo verde. Na versão inicial ele deve falhar porque o segundo aluguel foi aceito.
+3. Abra RegistrarLocacao em src/main/java/locadora/nucleo. Complete a verificação marcada como Atividade 1. A classe Filme oferece o método estaAlugado(). A exceção FilmeJaAlugadoException já está pronta.
+4. Rode o teste novamente. Pare e reinicie LocadoraApplication e repita os dois pedidos no navegador. Atualizar só a página limpa o histórico visual, mas não libera o filme.
+5. Em RegistrarLocacaoTest, troque o adaptador na linha marcada como Atividade 2. Execute o mesmo teste. O JUnit fornece uma pasta temporária nova a cada execução. Essa troca afeta só o teste.
+
+O controller recebe o pedido HTTP e usa a porta AlugarFilme. RegistrarLocacao implementa essa porta e conhece a interface RepositorioDeFilmes. Os adaptadores em memória e arquivo implementam essa interface. O núcleo não importa classes do Spring.
+
+Os testes não precisam do servidor ligado. Para iniciar outra cópia da aplicação na mesma máquina, encerre primeiro a que está usando a porta 8080.

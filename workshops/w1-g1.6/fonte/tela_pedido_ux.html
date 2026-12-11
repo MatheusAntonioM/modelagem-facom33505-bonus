@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>TechnoMonte 2026 · O pedido na tela do app — o que o usuário vê</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe Print', 'Comic Sans MS', 'Marker Felt', cursive;
+          width: 1440px; height: 530px; background: #fff; position: relative;
+          padding: 20px; }
+  h1 { font-size: 30px; text-align: center; margin: 6px 0 10px; color: #1e1e1e; }
+  .legend { display: flex; gap: 18px; justify-content: center; flex-wrap: wrap;
+             margin-bottom: 14px; }
+  .legend .item { display: flex; align-items: center; gap: 6px; font-size: 15px;
+                   color: #495057; }
+  .chip { width: 26px; height: 26px; border: 2px solid #495057; border-radius: 3px;
+           transform: rotate(-2deg); box-shadow: 2px 2px 3px rgba(0,0,0,.12); }
+  .postit { position: absolute; border: 2px solid #1e1e1e; border-radius: 6px;
+             padding: 8px 10px; display: flex; align-items: center;
+             justify-content: center; text-align: center;
+             box-shadow: 3px 4px 6px rgba(0,0,0,.18); line-height: 1.25; }
+  .event    { background: #ffd8a8; font-size: 19px; color: #1e1e1e; }
+  .command  { background: #a5d8ff; font-size: 17px; color: #1e1e1e; }
+  .actor    { background: #ffe066; font-size: 17px; color: #1e1e1e; }
+  .policy   { background: #e5dbff; font-size: 15px; color: #495057;
+               border-color: #495057; }
+  .aggregate{ background: #d0bfff; border: 3px dashed #7048e8; position: absolute;
+               z-index: 0; }
+  .aggregate .lbl { position: absolute; top: 3px; left: 8px; font-size: 14px;
+                     color: #5f3dc4; }
+  .readmodel{ background: #b2f2bb; font-size: 15px; color: #1e1e1e; }
+  .hotspot  { background: #ffc9c9; font-size: 15px; color: #c92a2a;
+               border-color: #c92a2a; }
+  .postit:nth-child(odd)  { transform: rotate(-1.2deg); }
+  .postit:nth-child(even) { transform: rotate(1deg); }
+  svg.wires { position: absolute; inset: 0; width: 100%; height: 100%;
+               pointer-events: none; z-index: 1; }
+  .wires path { fill: none; stroke-width: 2.2; stroke-linecap: round; opacity: .92; }
+  .wires text { font-family: inherit; font-size: 14px; fill: #495057; }
+</style>
+</head>
+<body>
+<h1>TechnoMonte 2026 · O pedido na tela do app — o que o usuário vê</h1>
+
+<div class="legend">
+  <div class="item"><span class="chip" style="background:#ffd8a8"></span>Evento de domínio</div>
+  <div class="item"><span class="chip" style="background:#a5d8ff"></span>Comando</div>
+  <div class="item"><span class="chip" style="background:#ffe066"></span>Ator</div>
+  <div class="item"><span class="chip" style="background:#e5dbff"></span>Policy (automação)</div>
+  <div class="item"><span class="chip" style="background:#b2f2bb"></span>Read model (tela)</div>
+  <div class="item"><span class="chip" style="background:#d0bfff"></span>Agregado</div>
+  <div class="item"><span class="chip" style="background:#ffc9c9"></span>Hot spot (dúvida)</div>
+</div>
+
+
+
+<div class="postit policy" style="left:220px;top:170px;width:190px;height:84px;">Pedido Realizado</div>
+<div class="postit policy" style="left:530px;top:170px;width:190px;height:84px;">Preparando Pedido…</div>
+<div class="postit policy" style="left:840px;top:170px;width:200px;height:84px;">A Fábrica de Bolos</div>
+<div class="postit hotspot" style="left:1150px;top:170px;width:210px;height:84px;">Cronômetro falso:<br>a partir de 4 min</div>
+<div class="postit event" style="left:220px;top:380px;width:190px;height:90px;">Pedido<br>Confirmado</div>
+<div class="postit event" style="left:530px;top:380px;width:190px;height:90px;">Pedidos Retidos<br>por 5min</div>
+<div class="postit event" style="left:840px;top:380px;width:200px;height:90px;">Pedidos Próximos<br>Agrupados (raio 2km)</div>
+<div class="postit event" style="left:1150px;top:380px;width:210px;height:90px;">Despacho de<br>Rota</div>
+
+<svg class="wires">
+<path d="M410,215 Q470,215.0 530,215" stroke="#1e1e1e"/>
+<path d="M720,215 Q780,215.0 840,215" stroke="#1e1e1e"/>
+<path d="M1040,215 Q1100,215.0 1150,215" stroke="#1e1e1e"/>
+<path d="M410,427 Q470,427.0 530,427" stroke="#1e1e1e"/>
+<path d="M720,427 Q780,427.0 840,427" stroke="#1e1e1e"/>
+<path d="M1040,427 Q1100,427.0 1150,427" stroke="#1e1e1e"/>
+<path d="M315,260 Q319,320.0 315,380" stroke="#495057" stroke-dasharray="7 6"/>
+<path d="M625,260 Q629,320.0 625,380" stroke="#495057" stroke-dasharray="7 6"/>
+<path d="M940,260 Q944,320.0 940,380" stroke="#495057" stroke-dasharray="7 6"/>
+<path d="M1255,260 Q1259,320.0 1255,380" stroke="#495057" stroke-dasharray="7 6"/>
+<polygon points="516,209 516,221 530,215" fill="#1e1e1e"/>
+<polygon points="826,209 826,221 840,215" fill="#1e1e1e"/>
+<polygon points="1136,209 1136,221 1150,215" fill="#1e1e1e"/>
+<polygon points="516,421 516,433 530,427" fill="#1e1e1e"/>
+<polygon points="826,421 826,433 840,427" fill="#1e1e1e"/>
+<polygon points="1136,421 1136,433 1150,427" fill="#1e1e1e"/>
+<polygon points="309,366 321,366 315,380" fill="#495057"/>
+<polygon points="619,366 631,366 625,380" fill="#495057"/>
+<polygon points="934,366 946,366 940,380" fill="#495057"/>
+<polygon points="1249,366 1261,366 1255,380" fill="#495057"/>
+</svg>
+<div style="position:absolute;left:220px;top:120px;font-size:14px;color:#495057;">O QUE O USUÁRIO VÊ</div>
+<div style="position:absolute;left:220px;top:336px;font-size:14px;color:#495057;">A LÓGICA REAL DO SISTEMA</div>
+</body>
+</html>

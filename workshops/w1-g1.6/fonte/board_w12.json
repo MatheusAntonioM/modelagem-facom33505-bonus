@@ -1,0 +1,200 @@
+{
+  "title": "TechnoMonte 2026 · O pedido na tela do app — o que o usuário vê",
+  "nodes": {
+    "pedido": [
+      {
+        "id": "t1",
+        "kind": "policy",
+        "x": 220,
+        "y": 170,
+        "w": 190,
+        "text": "Pedido Realizado"
+      },
+      {
+        "id": "t2",
+        "kind": "policy",
+        "x": 530,
+        "y": 170,
+        "w": 190,
+        "text": "Preparando Pedido…"
+      },
+      {
+        "id": "t3",
+        "kind": "policy",
+        "x": 840,
+        "y": 170,
+        "w": 200,
+        "text": "A Fábrica de Bolos"
+      },
+      {
+        "id": "t4",
+        "kind": "hotspot",
+        "x": 1150,
+        "y": 170,
+        "w": 210,
+        "text": "Cronômetro falso:\na partir de 4 min"
+      }
+    ],
+    "real": [
+      {
+        "id": "r1",
+        "kind": "event",
+        "x": 220,
+        "y": 380,
+        "w": 190,
+        "text": "Pedido\nConfirmado"
+      },
+      {
+        "id": "r2",
+        "kind": "event",
+        "x": 530,
+        "y": 380,
+        "w": 190,
+        "fs": 14,
+        "text": "Pedidos Retidos\npor 5min"
+      },
+      {
+        "id": "r3",
+        "kind": "event",
+        "x": 840,
+        "y": 380,
+        "w": 200,
+        "fs": 14,
+        "text": "Pedidos Próximos\nAgrupados (raio 2km)"
+      },
+      {
+        "id": "r4",
+        "kind": "event",
+        "x": 1150,
+        "y": 380,
+        "w": 210,
+        "text": "Despacho de\nRota"
+      }
+    ]
+  },
+  "labels": [
+    {
+      "x": 220,
+      "y": 120,
+      "text": "O QUE O USUÁRIO VÊ"
+    },
+    {
+      "x": 220,
+      "y": 336,
+      "text": "A LÓGICA REAL DO SISTEMA"
+    }
+  ],
+  "arrows": [
+    {
+      "kind": "solid",
+      "from": [
+        410,
+        215
+      ],
+      "to": [
+        530,
+        215
+      ]
+    },
+    {
+      "kind": "solid",
+      "from": [
+        720,
+        215
+      ],
+      "to": [
+        840,
+        215
+      ]
+    },
+    {
+      "kind": "solid",
+      "from": [
+        1040,
+        215
+      ],
+      "to": [
+        1150,
+        215
+      ]
+    },
+    {
+      "kind": "solid",
+      "from": [
+        410,
+        427
+      ],
+      "to": [
+        530,
+        427
+      ],
+      "head": "end"
+    },
+    {
+      "kind": "solid",
+      "from": [
+        720,
+        427
+      ],
+      "to": [
+        840,
+        427
+      ]
+    },
+    {
+      "kind": "solid",
+      "from": [
+        1040,
+        427
+      ],
+      "to": [
+        1150,
+        427
+      ]
+    },
+    {
+      "kind": "dashed",
+      "from": [
+        315,
+        260
+      ],
+      "to": [
+        315,
+        380
+      ]
+    },
+    {
+      "kind": "dashed",
+      "from": [
+        625,
+        260
+      ],
+      "to": [
+        625,
+        380
+      ]
+    },
+    {
+      "kind": "dashed",
+      "from": [
+        940,
+        260
+      ],
+      "to": [
+        940,
+        380
+      ]
+    },
+    {
+      "kind": "dashed",
+      "from": [
+        1255,
+        260
+      ],
+      "to": [
+        1255,
+        380
+      ]
+    }
+  ]
+}
